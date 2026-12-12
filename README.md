@@ -107,6 +107,7 @@ An agent takes many steps, calls tools and keeps state, so knowing whether it wo
 - [Coval](https://www.coval.ai) - Simulates conversations to test and evaluate voice agents before and after release.
 - [Hamming](https://hamming.ai) - Tests voice agents with simulated calls and monitors them in production.
 - [Maxim](https://www.getmaxim.ai/products/agent-simulation-evaluation) - Simulates multi-turn users against an agent and scores the runs.
+- [Noveum](https://noveum.ai/en/novasynth) - Tests voice and chat agents with simulated callers over phone or LiveKit and scores each call.
 - [Okareo](https://okareo.com) - Simulates real users to test voice and text agents before release.
 
 ## Eval frameworks
