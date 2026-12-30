@@ -82,6 +82,7 @@ An agent takes many steps, calls tools and keeps state, so knowing whether it wo
 - [Galileo](https://galileo.ai) - Agent observability and evals that score runs with small judge models.
 - [HoneyHive](https://www.honeyhive.ai) - Agent tracing, evaluation and monitoring for teams running agents in production.
 - [LangSmith](https://www.langchain.com/langsmith) - LangChain's hosted tracing, datasets and LLM-as-judge evals for any agent stack.
+- [NeoMundi Agentic Metrology](https://github.com/neomundi-io/n8n-nodes-neomundi) - Compares corresponding observations across two n8n agent missions, with a fixed-input example for reproducing a step-level difference.
 - [Openlayer](https://www.openlayer.com) - Testing, monitoring and governance for models and agents in regulated companies.
 - [Raindrop](https://www.raindrop.ai) - Production monitoring that finds silent agent failures in real user traffic.
 - [Respan](https://www.respan.ai) - Platform, formerly Keywords AI, that routes, monitors and evaluates agent runs.
